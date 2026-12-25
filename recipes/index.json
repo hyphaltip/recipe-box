@@ -382,6 +382,33 @@
     "file": "chicken-noodle-soup-with-spicy-sausage.md"
   },
   {
+    "id": "chili-bean-soup-from-frozen-squares",
+    "title": "Chili Bean Soup from Frozen Squares",
+    "cuisine": "american",
+    "category": "dinner",
+    "servings": 4,
+    "prep_time": 5,
+    "cook_time": 25,
+    "difficulty": "easy",
+    "tags": [
+      "budget",
+      "quick",
+      "one-pan",
+      "kid-friendly",
+      "comfort-food",
+      "batch-cook"
+    ],
+    "status": "draft",
+    "source": {
+      "name": "Handwritten recipe card (transcribed from image)",
+      "author": "unknown"
+    },
+    "created": "2026-12-21",
+    "updated": "2026-12-21",
+    "slug": "chili-bean-soup-from-frozen-squares",
+    "file": "chili-bean-soup-from-frozen-squares.md"
+  },
+  {
     "id": "classic-chicken-noodle-soup",
     "title": "Classic Chicken Noodle Soup",
     "cuisine": "american",
@@ -814,6 +841,41 @@
     "updated": "2026-11-18",
     "slug": "greek-lemon-potatoes",
     "file": "greek-lemon-potatoes.md"
+  },
+  {
+    "id": "hearty-pork-chop-stew",
+    "title": "Hearty Pork Chop Stew",
+    "cuisine": "american",
+    "category": "dinner",
+    "servings": 4,
+    "prep_time": 15,
+    "cook_time": 1,
+    "difficulty": "easy",
+    "tags": [
+      "one-pan",
+      "comfort-food",
+      "gluten-free",
+      "dairy-free",
+      "high-protein",
+      "budget",
+      "batch-cook",
+      "winter"
+    ],
+    "status": "published",
+    "source": {
+      "name": "User-provided recipe",
+      "author": "Unknown"
+    },
+    "nutrition": {
+      "calories": 650,
+      "protein_g": 42,
+      "carbs_g": 48,
+      "fat_g": 28
+    },
+    "created": "2026-12-22",
+    "updated": "2026-12-24",
+    "slug": "hearty-pork-chop-stew",
+    "file": "hearty-pork-chop-stew.md"
   },
   {
     "id": "kung-pao-chicken",

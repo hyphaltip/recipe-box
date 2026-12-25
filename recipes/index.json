@@ -444,6 +444,38 @@
     "file": "classic-chicken-noodle-soup.md"
   },
   {
+    "id": "classic-chocolate-chip-cookies",
+    "title": "Classic Chocolate Chip Cookies",
+    "cuisine": "american",
+    "category": "dessert",
+    "servings": 18,
+    "prep_time": 15,
+    "cook_time": 10,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "nut-free",
+      "kid-friendly",
+      "quick",
+      "baking",
+      "comfort-food"
+    ],
+    "status": "published",
+    "source": {
+      "name": "Original recipe"
+    },
+    "nutrition": {
+      "calories": 185,
+      "protein_g": 2.5,
+      "carbs_g": 24,
+      "fat_g": 9
+    },
+    "created": "2026-12-24",
+    "updated": "2026-12-24",
+    "slug": "classic-chocolate-chip-cookies",
+    "file": "classic-chocolate-chip-cookies.md"
+  },
+  {
     "id": "classic-egg-salad-sandwich",
     "title": "Classic Egg Salad Sandwich",
     "cuisine": "american",
